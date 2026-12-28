@@ -1,4 +1,4 @@
-# Running Jellyfin over Tailscale with a Mullvad Kill Switch
+# Running Jellyfin over Tailscale with a Mullvad Kill Switch (media stack part 1)
 
 ## Summary
 
